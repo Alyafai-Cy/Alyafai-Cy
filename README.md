@@ -1,16 +1,48 @@
-## Hi there 👋
 
-<!--
-**Alyafai-Cy/Alyafai-Cy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Hamzah Alyafai
 
-Here are some ideas to get you started:
+### 🛡️ Cybersecurity Student | Aspiring Security Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Cybersecurity student passionate about learning how technology works and how to protect systems, networks, and digital information.
+
+---
+
+## 🎯 About Me
+
+- 🎓 Cybersecurity Student
+- 🐍 Currently learning Python
+- 🐧 Exploring Linux and Kali Linux
+- 🌐 Learning Computer Networking
+- 🔐 Interested in Red Team & Blue Team
+- 🚀 Building practical cybersecurity skills through hands-on projects
+
+## 🛠️ Technologies I'm Learning
+
+<p>
+  <img src="https://img.shields.io/badge/Python-Learning-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Linux-Learning-black?logo=linux" />
+  <img src="https://img.shields.io/badge/Git-Learning-orange?logo=git" />
+  <img src="https://img.shields.io/badge/GitHub-Using-black?logo=github" />
+</p>
+
+## 🔐 Cybersecurity Interests
+
+- Network Security
+- Ethical Hacking
+- Digital Forensics
+- Security Operations (SOC)
+- Vulnerability Assessment
+
+## 📚 Current Goals
+
+- Improve my Python programming skills.
+- Learn Linux and networking.
+- Practice in legal cybersecurity labs.
+- Build and document real projects.
+- Develop my Red Team and Blue Team knowledge.
+
+---
+
+### 💡 Learning Every Day. Building a Safer Digital World.
+
+📍 Qatar
